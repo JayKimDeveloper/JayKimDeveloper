@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jaykimd.tech/">Portfolio</a> ·
+  <a href="https://medium.com/@jaykimdevleoper/">Blog</a> ·
   <a href="https://www.linkedin.com/in/jaykimyh/">LinkedIn</a>
 </p>
 
