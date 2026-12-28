@@ -1,29 +1,30 @@
-<h1 align="center">Hi, I'm Young Hyun Kim 👋</h1>
+<h1 align="center">Hi, I'm Jay (Young Hyun) Kim 👋</h1>
 
 <p align="center">
-  <strong>Software Engineer building reliable backend, cloud, mobile, and AI-powered systems.</strong>
-</p>
-
-<p align="center">
-  Based in Melbourne, Australia · Open to software engineering opportunities and open-source collaboration
+  <strong>Backend software engineer in Melbourne, Australia</strong>
 </p>
 
 <p align="center">
   <a href="https://medium.com/@jaykimdevleoper/">Blog</a> ·
-  <a href="https://www.linkedin.com/in/jaykimyh/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/jaykimyh/">LinkedIn</a> ·
+  <a href="mailto:kyhyun1999@gmail.com">Email</a>
 </p>
 
 ## About me
 
-I am a backend-focused software engineer with professional experience across enterprise applications, logistics platforms, AI products, robotics, and native iOS apps.
+I have six years of commercial experience, mostly in Java and Spring Boot. I've worked on logistics, robotics, automotive and golf products, and built a few iOS apps along the way.
 
-- I build scalable services with **Java, Kotlin, Spring Boot, PostgreSQL, Redis, RabbitMQ, and Kafka**.
-- I ship and operate systems with **AWS, Docker, Kubernetes, Jenkins, and GitHub Actions**.
-- I have delivered mobile and edge features using **Swift, SwiftUI, BLE, iBeacon, GNSS/NTRIP, and Sigfox**.
-- I have optimized **YOLOv5 and custom ML inference pipelines** for real-time feedback on edge devices.
-- I am currently completing a **Master of Information Technology and Systems**, specializing in Data Analytics and Artificial Intelligence.
+I'm now doing a Master of Information Technology and Systems at the University of Tasmania, specialising in Data Analytics and Artificial Intelligence. I'm open to software engineering roles in Australia.
 
-## Core technologies
+## Things I've worked on
+
+- **Logistics tracking platform:** Sole backend engineer in a team of four. Took a Sigfox-based platform supporting about 25,000 field devices from initial design to production, including the telemetry pipeline, Wi-Fi-assisted geolocation, geofencing and AWS infrastructure. *Java, Spring, PostgreSQL, Amazon EKS*
+- **Home robot:** Wrote an RS-485 serial communication library and the backend for over-the-air firmware updates during product development. *Kotlin, Spring Boot, MySQL, Kubernetes*
+- **Golf swing analysis:** Worked on a Windows-based product from demo stage to commercial release, including the camera data pipeline and ML model integration. *YOLOv5, custom ML models*
+- **iOS apps:** Launched two child-safety apps for clients in Japan, and built an NTRIP client for centimetre-level GNSS positioning. *Swift, BLE, iBeacon*
+- **Automotive business systems:** Built inventory, sales and maintenance workflows for Kia, and replaced manual per-file releases with an automated pipeline. *Java, PL/SQL, Oracle Database, Jenkins, Docker*
+
+## Tech
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -36,9 +37,8 @@ I am a backend-focused software engineer with professional experience across ent
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle_Database-C74634?style=flat-square" alt="Oracle Database" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
 </p>
 
 <p>
@@ -49,25 +49,12 @@ I am a backend-focused software engineer with professional experience across ent
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
 
-## Selected engineering impact
+## Currently
 
-- Improved real-time golf-swing feedback by integrating **YOLOv5 and custom ML models**, then reducing inference latency on edge devices.
-- Led backend work for a **Sigfox-based logistics tracking platform** and built a Jenkins/Docker delivery pipeline that improved delivery speed by **40%**.
-- Developed services for an **AI home-robot platform** with Kotlin, Spring Boot, MySQL, Docker, and Kubernetes.
-- Built native iOS capabilities for child safety and high-accuracy GNSS products using **BLE, iBeacon, background services, SwiftUI, and NTRIP**.
-- Developed and maintained production systems including a mobile application serving **2M+ downloads**.
+- Building ATLAS, a personal project, with OpenClaw, Claude Code and Codex handling parts of the planning, coding and review. *Kotlin, Spring Boot, PostgreSQL, React Native*
+- Learning more about distributed systems and observability
 
-## What I am working on
+## Writing
 
-- Contributing to Java open-source projects, beginning with testing and static-analysis tooling.
-- Deepening my knowledge of distributed systems, observability, and cloud-native application design.
-- Connecting production backend engineering with practical AI and data systems.
-
-## Let's connect
-
-I enjoy collaborating on backend infrastructure, developer tooling, AI integrations, and products that solve real operational problems.
-
-<p>
-  <a href="https://jaykimd.tech/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jaykimyh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</p>
+- [What Actually Broke When I Ran a Multi-Agent Dev Setup on One MacBook](https://jaykimdevleoper.medium.com/what-actually-broke-when-i-ran-a-multi-agent-dev-setup-on-one-macbook-86cc5d497ac0)
+- [I Tried to Reverse-Engineer a Legendary Bitcoin Trader. It Didn't Go Well.](https://jaykimdevleoper.medium.com/i-tried-to-reverse-engineer-a-legendary-bitcoin-trader-it-didnt-go-well-1928a6d7cd51)
